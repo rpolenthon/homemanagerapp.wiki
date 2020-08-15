@@ -6,4 +6,4 @@
 
 
 ## German
-* Für Homemanager vorbereiten
+* [Für Homemanager vorbereiten] (https://github.com/rpolenthon/homemanagerapp/wiki/Für-Homemanager-vorbereiten)
