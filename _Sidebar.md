@@ -8,3 +8,4 @@
 
 ## German
 * [Für Homemanager vorbereiten](https://github.com/rpolenthon/homemanagerapp/wiki/Für-Homemanager-vorbereiten)
+* [Neue Instanz erstellen (Homebridge)](https://github.com/rpolenthon/homemanagerapp/wiki/Neue-Instanz-erstellen-(Homebridge))
