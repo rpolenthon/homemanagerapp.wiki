@@ -2,7 +2,7 @@
 
 
 ## English
-* Get ready for Homemanager
+* [Get ready for Homemanager](https://github.com/rpolenthon/homemanagerapp/wiki/Get-ready-for-Homemanager)
 
 
 ## German
