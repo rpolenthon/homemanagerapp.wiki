@@ -1,3 +1,2 @@
-Diese Seite steht nach der HM3 Beta zur Verfügung.
-
-Kontaktiere uns in der Zwischenzeit unter info@homemanager-app.de
+# Achtung:
+**Aufgrund eines Fehlers in der HOOBS Core Software, ist die Erstellung von Instanzen unter HOOBS 3 aktuell leider nicht möglich. Sobald der Fehler vom HOOBS Team behoben wurde, werden wir die Funktion wieder in der App anbieten.**
