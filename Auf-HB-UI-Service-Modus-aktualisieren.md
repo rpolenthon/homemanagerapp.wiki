@@ -1,3 +1,1 @@
-Diese Seite steht nach der HM3 Beta zur Verfügung.
-
-Kontaktiere uns in der Zwischenzeit unter info@homemanager-app.de
+Wiki Artikel wurden auf unseren Blog verschoben, bitte besuche [https://www.homemanager-app.de/post/auf-hb-service-modus-aktualisieren](https://www.homemanager-app.de/post/auf-hb-service-modus-aktualisieren)
