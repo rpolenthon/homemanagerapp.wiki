@@ -1,3 +1,1 @@
-This page will be available after HM3 beta.
-
-Please contact us in the meanwhile under info@homemanager-app.de
+Wiki articles have been moved to our blog, please visit [https://www.homemanager-app.de/post/get-ready-for-homemanager](https://www.homemanager-app.de/post/get-ready-for-homemanager)
